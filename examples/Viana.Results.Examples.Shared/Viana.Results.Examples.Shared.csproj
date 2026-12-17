@@ -12,6 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
     <ProjectReference Include="..\..\src\Viana.Results\Viana.Results.csproj" />
     <ProjectReference Include="..\..\src\Viana.Results.AspNetCore\Viana.Results.AspNetCore.csproj" />
     <ProjectReference Include="..\..\src\Viana.Results.Mvc\Viana.Results.Mvc.csproj" />
